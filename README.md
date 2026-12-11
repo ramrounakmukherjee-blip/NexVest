@@ -237,11 +237,3 @@ Market training data: [Finance-broski point-in-time NSE/BSE
 sample](https://github.com/Finance-broski/pit-data-sample), licensed under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Full attribution is
 kept in `backend/app/data_sources/market_training/ATTRIBUTION.md`.
-
-## AI assistance
-
-Parts of this codebase were written with AI coding assistance, and every change
-was reviewed, run and tested (backend unit tests, frontend Vitest suite, strict
-TypeScript build, Lighthouse) before submission. Research outputs, prices and
-judge scenarios are clearly labelled as synthetic, delayed or untrusted - the
-system never presents generated text as a verified market fact.
