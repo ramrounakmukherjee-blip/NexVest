@@ -1,6 +1,6 @@
 # NexVest
 
-**An evidence-led research desk for Indian equities.** NexVest is a multi-agent
+**An evidence-led research desk for Indian equities.**  NexVest is a multi-agent
 workbench that researches a company, debates it, commits to a probability
 forecast, traces every claim to a source, screens for manipulation, and manages a
 risk-limited paper portfolio - then explains the result to a first-time investor.
